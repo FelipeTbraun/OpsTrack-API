@@ -1,3 +1,5 @@
+[![CI](https://github.com/FelipeTbraun/OpsTrack-API/actions/workflows/ci.yml/badge.svg)](https://github.com/FelipeTbraun/OpsTrack-API/actions/workflows/ci.yml)
+
 ## Rodando com Docker
 
 **Construir a imagem:**
