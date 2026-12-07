@@ -1,3 +1,5 @@
+[![CI](https://github.com/SEU_USUARIO/SEU_REPOSITORIO/actions/workflows/ci.yml/badge.svg)](https://github.com/SEU_USUARIO/SEU_REPOSITORIO/actions/workflows/ci.yml)
+
 ## Rodando com Docker
 
 **Construir a imagem:**
